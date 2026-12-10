@@ -4,6 +4,6 @@ import express from "express";
 
 const router = express.Router();
 
-router.get("/branches", BranchController.getAllBranchs);
+router.get("/", BranchController.getAllBranchs);
 
-export const BranchRoute = router;
+export const BranchRoutes = router;
